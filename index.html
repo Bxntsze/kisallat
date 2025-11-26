@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kisállat</title>
+    <style>
+        body{
+            background-color: mediumspringgreen;
+        }
+        #terulet{
+            width: 500px;
+            margin: 0px auto;
+        }
+        #kep{
+            width: 300px;
+            height: 200px;
+            border: 1px solid black;
+            border-radius: 10px;
+            box-shadow: 2px 2px 5px black;
+            
+        }
+        #kepek img:hover{
+            opacity: 90%;
+            cursor: pointer;
+        }
+        #kepek{
+            margin-right: 10px;
+        }
+        #asd{
+            display: flex;
+        }
+        #feher{
+            background-color: white;
+            border: 1px solid black;
+            border-radius: 10px;
+            padding: 10px;
+            margin: 10px auto;
+        }
+    </style>
+    <script>
+        async function valami() {
+            let json = await fetch("https://barsonyj.github.io/json/kisallat/adat.json")
+            
+            console.log(json);
+        }
+        
+        let html = "";
+        function start(){
+            
+        }
+
+        /*function kovetkezo{
+            
+        }*/
+        
+    </script>
+    <script src="kisallat.js"></script>
+</head>
+<body onload="valami()">
+    <div id="terulet">
+        <div id="asd">
+            <div id="kep">
+
+            </div>
+            <div id="kepek">
+                <img src="kovetkezo.png" id="kovetkezo" onclick="kovetkezo();"><br>
+                <img src="elozo.png" id="elozo" onclick="elozo();"><br>
+            </div>
+        </div>
+        <div id="feher">
+
+        </div>
+    </div>
+
+</body>
+</html>
